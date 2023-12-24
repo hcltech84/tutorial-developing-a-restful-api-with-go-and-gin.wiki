@@ -1,6 +1,6 @@
 ```go
 func getAlbums(c *gin.Context) {
-  c.IndentedJSON(http.statusOK, albums)
+  c.IndentedJSON(http.StatusOK, albums)
 }
 ```
 
