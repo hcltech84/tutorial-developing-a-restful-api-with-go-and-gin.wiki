@@ -1,1 +1,1 @@
-Welcome to the tutorial-developing-a-restful-api-with-go-and-gin wiki!
+- Tutorial: Developing a RESTful API with Go and Gin: https://go.dev/doc/tutorial/web-service-gin
